@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>École Moderne</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f4f6f9;}
+    header {background:#0d47a1; color:white; padding:20px; text-align:center;}
+    nav {background:#1565c0; padding:10px; text-align:center;}
+    nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+    .hero {padding:60px; text-align:center; background:#e3f2fd;}
+    .hero h1 {font-size:2.5em;}
+    .container {padding:40px;}
+    .card {background:white; padding:20px; margin:15px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);} 
+    .grid {display:flex; flex-wrap:wrap;}
+    .grid .card {flex:1 1 30%;}
+    form input, form textarea {width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ccc;}
+    button {background:#0d47a1; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;}
+    .whatsapp {display:inline-block; margin-top:10px; background:#25D366; color:white; padding:10px 15px; border-radius:5px; text-decoration:none;}
+    footer {background:#0d47a1; color:white; text-align:center; padding:15px; margin-top:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>École Moderne Excellence</h1>
+  <p>Sibiribougou - Près du marché</p>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#">Programmes</a>
+  <a href="#">Frais</a>
+  <a href="#">Inscription</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Bienvenue dans notre école</h1>
+  <p>Une éducation moderne adaptée au système éducatif malien</p>
+</section>
+
+<div class="container">
+  <h2>Nos programmes</h2>
+  <div class="grid">
+    <div class="card"><h3>Maternelle</h3><p>Éveil et développement des enfants.</p></div>
+    <div class="card"><h3>1er cycle</h3><p>Base : lecture, écriture, calcul.</p></div>
+    <div class="card"><h3>2e cycle</h3><p>Préparation au DEF.</p></div>
+    <div class="card"><h3>Secondaire</h3><p>Préparation au BAC.</p></div>
+    <div class="card"><h3>Informatique</h3><p>Formation numérique moderne.</p></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Frais de scolarité</h2>
+  <p>Maternelle : XX FCFA</p>
+  <p>1er cycle : XX FCFA</p>
+  <p>2e cycle : XX FCFA</p>
+  <p>Secondaire : XX FCFA</p>
+</div>
+
+<div class="container">
+  <h2>Pré-inscription</h2>
+  <form>
+    <input type="text" placeholder="Nom de l'élève" required>
+    <input type="text" placeholder="Classe" required>
+    <input type="tel" placeholder="Téléphone" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</div>
+
+<div class="container">
+  <h2>Contact</h2>
+  <p>Téléphone : +223 XX XX XX XX</p>
+  <a class="whatsapp" href="https://wa.me/223XXXXXXXX">Contact WhatsApp</a>
+</div>
+
+<footer>
+  <p>© 2026 École Moderne Excellence</p>
+</footer>
+
+</body>
+</html>
